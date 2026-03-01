@@ -1,5 +1,6 @@
 resource "aws_s3_bucket" "serverless-bucket" {
   bucket = "my-serverless-bucket-00123" # Ensure this name is globally unique
+  force_destroy = true
 
   tags = {
     Name        = "My-serverless-bucket"
